@@ -283,3 +283,25 @@ tbody tr:nth-child(even) {
 a[href$=".html"]::after {
   content: "↗" !important;
 }
+
+/* ==========================================
+    Chapter 3 Part II
+========================================== */
+/* ---------- Lab 21: Float and overflow ---------- */
+.screenshot {
+float: right;
+width: 45%;
+margin: 0 0 1rem 1.5rem; /* space on the right and below, where the text is */
+}
+
+.card h3,
+.card details {
+clear: both; /* start below the floated image */
+}
+
+pre {
+background-color: #22313f;
+color: #e4e9f0;
+padding: 1rem;
+overflow: auto;
+}
