@@ -97,6 +97,9 @@ body > nav {
     text-align: center;
     padding: 0.5rem;
     z-index: 100;
+    display: flex;
+    flex-flow: row wrap; /* direction + wrap in one line */
+    justify-content: center;
 }
 
 nav a {
@@ -139,6 +142,57 @@ a.back-to-top {
     border-radius: 1rem;
 }
 
+/*---------- Lab 23: Flexbox---------- */
+header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+#logo,
+header img {
+    margin: 0; /* flexbox handles the centring now */
+}
+.hero-text,
+.hero-text h1,
+.hero-text .tagline {
+    text-align: center;
+    margin-right: 4rem;
+}
+.hero-text h1 {
+    margin: 0 0 0.5rem;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.contact-links p {
+    margin: 0;
+    padding: 0.4rem 0.8rem;
+    background-color: white;
+    border: 1px solid #d5dde8;
+    justify-content: center;
+    align-content: center;
+}
+
+.skill-row {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+    margin: 0.5rem 0; /* Optional: controls spacing between rows */
+}
+
+/* Optional: Make the labels a consistent width so the meters line up nicely */
+.skill-row label {
+    width: 100px; 
+    font-weight: 600;
+}
+
 main {
     margin: 0 auto;
     padding: 0 1rem;
@@ -157,6 +211,14 @@ footer {
     margin-top: 3rem;
     background-color: #22313f;
     color: rgba(255, 255, 255, 0.8);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; /* first item left, last item right */
+    align-items: center;
+}
+
+footer p {
+margin: 0.25rem 0;
 }
 
 #logo,
