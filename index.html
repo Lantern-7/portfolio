@@ -85,101 +85,114 @@
         <hr> 
         
         <section id="skills">
-            <h2>Skills</h2> 
-            <ul> 
-                <li>Programming Languages 
-                    <ul type="square"> 
-                        <li>Python</li> 
-                        <li>C++</li> 
-                        <li>JavaScript</li> 
-                    </ul> 
-                </li> 
-                <li>Web Development 
-                    <ul type="circle"> 
-                        <li><abbr title="HyperText Markup Language">HTML</abbr> </li> 
-                        <li><abbr title="Cascading Style Sheet">CSS</abbr> </li> 
-                        <li>JavaScript</li> 
-                    </ul> 
-                </li> 
-                <li>Soft Skills 
-                    <ul> 
-                        <li>Teamwork</li> 
-                        <li>Communication</li> 
-                    </ul> 
-                </li> 
-            </ul>  
+             <h2>Skills</h2>
+            <div class="skills-grid"> 
+                <ul> 
+                    <li>Programming Languages 
+                        <ul type="square"> 
+                            <li>Python</li> 
+                            <li>C++</li> 
+                            <li>JavaScript</li> 
+                        </ul> 
+                    </li> 
+                    <li>Web Development 
+                        <ul type="circle"> 
+                            <li><abbr title="HyperText Markup Language">HTML</abbr> </li> 
+                            <li><abbr title="Cascading Style Sheet">CSS</abbr> </li> 
+                            <li>JavaScript</li> 
+                        </ul> 
+                    </li> 
+                    <li>Soft Skills 
+                        <ul> 
+                            <li>Teamwork</li> 
+                            <li>Communication</li> 
+                        </ul> 
+                    </li> 
+                </ul> 
+                
+                <div>
 
-            <h3>Skill Levels</h3> 
-                <p class="skill-row"> 
-                    <label for="lvl-html">HTML</label> 
-                    <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter> 
-                </p> 
+                    <h3>Skill Levels</h3> 
+                        <p class="skill-row"> 
+                            <label for="lvl-html">HTML</label> 
+                            <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter> 
+                        </p> 
 
-                <p class="skill-row"> 
-                    <label for="lvl-css">CSS</label> 
-                    <meter id="lvl-css" value="0.5" min="0" max="1">50%</meter> 
-                </p> 
+                        <p class="skill-row"> 
+                            <label for="lvl-css">CSS</label> 
+                            <meter id="lvl-css" value="0.5" min="0" max="1">50%</meter> 
+                        </p> 
 
-                <p class="skill-row"> 
-                    <label for="lvl-python">Python</label> 
-                    <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter> 
-                </p> 
+                        <p class="skill-row"> 
+                            <label for="lvl-python">Python</label> 
+                            <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter> 
+                        </p> 
 
-                <p class="skill-row"> 
-                    <label for="lvl-js">JavaScript</label> 
-                    <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter> 
-                </p>
+                        <p class="skill-row"> 
+                            <label for="lvl-js">JavaScript</label> 
+                            <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter> 
+                        </p>
+                </div>
 
-            <canvas id="skills-chart" width="300" height="150" style="border:1px solid #ccc;">Skills Bar Chart</canvas>    
-           
-            <h3>My Learning Roadmap</h3> 
-                <ol type="i"> 
-                    <li>HTML structure and content</li> 
-                    <li>CSS layout and design</li> 
-                    <li>JavaScript and the DOM</li> 
-                    <li>PHP and databases</li> 
-                    <li>Deploy my portfolio online</li> 
-                </ol> 
+                <canvas id="skills-chart" width="300" height="150" style="border:1px solid #ccc;">Skills Bar Chart</canvas>    
+                
+                <div>
+                    <h3>My Learning Roadmap</h3> 
+                        <ol type="i"> 
+                            <li>HTML structure and content</li> 
+                            <li>CSS layout and design</li> 
+                            <li>JavaScript and the DOM</li> 
+                            <li>PHP and databases</li> 
+                            <li>Deploy my portfolio online</li> 
+                        </ol> 
+                </div>
 
-            <h3>Tools I Use</h3> 
-                <dl> 
-                    <dt>VS Code</dt> 
-                    <dd>The code editor I use for every lab.</dd> 
-                    <dt>Chrome DevTools</dt> 
-                    <dd>Inspects the HTML of any page and helps me find mistakes.</dd> 
-                    <dt>Git and GitHub</dt> 
-                    <dd>Saves versions of my code and shares my projects online.</dd> 
-                </dl> 
+                <div>
+                    <h3>Tools I Use</h3> 
+                        <dl> 
+                            <dt>VS Code</dt> 
+                            <dd>The code editor I use for every lab.</dd> 
+                            <dt>Chrome DevTools</dt> 
+                            <dd>Inspects the HTML of any page and helps me find mistakes.</dd> 
+                            <dt>Git and GitHub</dt> 
+                            <dd>Saves versions of my code and shares my projects online.</dd> 
+                        </dl> 
+                </div>
+            </div>
         </section>
         <hr> 
     
         <section id="projects">
             <h2>Projects</h2> 
 
-            <article class="card">
-                <h3>Simple Calculator</h3>
-                <img src="images/project-calculator.png" alt="Screenshot of the calculator showing 12 + 30 = 42" width="400" height="250"> 
-                <p>A calculator that adds, subtracts, multiplies and divides.</p>
-            </article>
+            <div class="project-grid">
 
-            <article class="card">
-                <h3>Library Management System <span class="badge">New</span></h3> 
-                <img src="images/project-library.png" alt="Screenshot of the library management system" width="400" height="250"> 
-                <p>A console program for borrowing and returning books.</p> 
-            </article>
+                <article class="card">
+                    <h3>Simple Calculator</h3>
+                    <img src="images/project-calculator.png" alt="Screenshot of the calculator showing 12 + 30 = 42" width="400" height="250"> 
+                    <p>A calculator that adds, subtracts, multiplies and divides.</p>
+                </article>
 
-            <article class="card">
-                <h3>Fun Logic Challenge</h3>
-                <img src="images/fun-challenge.png" alt="Screenshot of the fun logic challenge webpage" width="400" height="300"> 
-                <p>An interactive web-based logic challenge that tests reasoning skills and score calculation.</p>
-            </article>
+                <article class="card">
+                    <h3>Library Management System <span class="badge">New</span></h3> 
+                    <img src="images/project-library.png" alt="Screenshot of the library management system" width="400" height="250"> 
+                    <p>A console program for borrowing and returning books.</p> 
+                </article>
 
-            <article class="card">
-                <h3>Budget Decision Tool</h3> 
-                <img src="images/budget-tool.png" alt="Screenshot of the budget decision tool webpage" width="400" height="300"> 
-                <p>A decision-support web application that evaluates whether a purchase fits with user's budget</p> 
-            </article>
+                <article class="card">
+                    <h3>Fun Logic Challenge</h3>
+                    <img src="images/fun-challenge.png" alt="Screenshot of the fun logic challenge webpage" width="400" height="300"> 
+                    <p>An interactive web-based logic challenge that tests reasoning skills and score calculation.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Budget Decision Tool</h3> 
+                    <img src="images/budget-tool.png" alt="Screenshot of the budget decision tool webpage" width="400" height="300"> 
+                    <p>A decision-support web application that evaluates whether a purchase fits with user's budget</p> 
+                </article>
             
+            </div>
+
             <article>
                 <h3>My First Program</h3> 
                 <p>The first thing I wrote in Python was <code>print("Hello, World!")</code>. 
